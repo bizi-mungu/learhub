@@ -1,0 +1,268 @@
+/* ===============================
+   NAVBAR CONTAINER
+================================= */
+.navbar {
+  width: 100%;
+  height: 80px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===============================
+   LOGO
+================================= */
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+
+/* ===============================
+   NAVIGATION LINKS
+================================= */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #4a40ff;
+}
+
+/* ===============================
+   AUTH BUTTONS
+================================= */
+.auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.login-btn {
+  padding: 8px 22px;
+  font-size: 15px;
+  background: transparent;
+  border: 2px solid #e6e6e6;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  color: #111;
+}
+
+.login-btn:hover {
+  background: #e6e6e6;
+}
+
+.signup-btn {
+  padding: 8px 22px;
+  font-size: 15px;
+  background: #4a40ff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  left: 40px;
+}
+
+.signup-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   RESPONSIVE SCREEN
+================================= */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 25px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .auth-buttons {
+    display: none;
+  }
+}
+
+/* -------- GLOBAL -------- */
+.home-container {
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background: #f9f9f9;
+}
+
+/* -------- HERO SECTION -------- */
+.hero-section {
+  text-align: center;
+  padding: 150px 40px;
+  background: linear-gradient(to right, #4377ff, #7a2cff);
+  color: white;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.hero-btn {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  color: #316bff;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.hero-btn:hover {
+  transform: scale(1.05);
+}
+
+/* -------- COURSES SECTION -------- */
+.courses-section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.courses-grid {
+  display: flex;
+  justify-content: center;
+ 
+  gap: 30px;
+}
+
+.course-card {
+  width: 350px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.5s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.course-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.course-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: black;
+}
+
+.course-info p {
+  color: gray;
+}
+
+.rating {
+  display: block;
+  margin-top: 10px;
+  color: #ffb400;
+  font-weight: 600;
+}
+
+.view-all-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #316bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* -------- TESTIMONIALS SECTION -------- */
+.testimonials-section {
+  background: #f1f3f6;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.testimonials-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  width: 420px;
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.testimonial-text {
+  font-style: italic;
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.testimonial-card h4 {
+  margin-bottom: 5px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.section-title{
+color:black 
+
+}
+
+
